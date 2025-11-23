@@ -1,0 +1,27 @@
+<div class="container">
+    <div class="bmi-calculator">
+        <div class="card">
+            <h3 class="header">BMI Calculator</h3>
+            <div class="data">
+                <div class="myfields">
+                    <label for="weight" class="weight">Weight:</label>
+                    <input type="number" [(ngModel)]="weight" id="weight" placeholder="Weight in kg">
+                    <label for="height" class="height">Height:</label>
+                    <input type="number" [(ngModel)]="height" id="height" placeholder="Height in m">
+                </div>
+                <div class="btns">
+                    <button type="submit" class="submit-btn" (click)="calculateBMI()">Calculate BMI</button>
+                    <button type="reset" class="reset-btn" (click)="onReset()">Reset</button>
+                </div>
+                <div class="result">
+                    <h4 class="result-head">Calculated BMI is :</h4>
+                    <div class="output">{{result.toFixed(2)}}</div>
+                    <div class="status">{{status}}</div>
+                </div>
+            </div>
+            <div class="footer">
+                <p class="footer-para">A normal BMI for most adults is between 18 and 25.</p>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,128 @@
+.bmi-calculator
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+.card
+{
+    width: 50rem;
+    box-shadow: .1rem .1rem .2rem .3rem rgba(0, 0, 0, 0.4);
+}
+.header
+{
+    background-color: gold;
+    color: black;
+    text-align: center;
+    padding: 1rem 0 1rem 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.data
+{
+    padding: 2rem 10rem;
+}
+.myfields
+{
+    display: flex;
+    flex-direction: column;
+}
+.myfields label
+{
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: black;
+}
+.myfields input
+{
+    height: 1.5rem;
+    font-size: 1.2rem;
+    padding: 1.2rem 1rem;
+    border: .1rem solid black;
+}
+.height
+{
+    margin-top: 1rem;
+}
+.btns
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin: 2rem 0 2rem 0;
+}
+.btns button:nth-child(2)
+{
+    margin-left: 1rem;
+}
+.btns .submit-btn
+{
+    padding: .3rem 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: .1rem solid gold;
+    background-color: gold;
+    color: black;
+    transition: all .3s;
+}
+.btns .submit-btn:hover
+{
+    background-color: transparent;
+    transition: all .3s;
+}
+.btns .reset-btn
+{
+    padding: .3rem 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: .1rem solid rgb(216, 212, 212);
+    background-color: rgb(216, 212, 212);
+    color: black;
+    transition: all .3s;
+}
+.btns .reset-btn:hover
+{
+    background-color: transparent;
+    transition: all .3s;
+}
+.result
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: .1rem solid darkgray;
+    padding: 1rem 6rem;
+}
+.result .result-head
+{
+    color: black;
+    font-weight: 600;
+}
+.result .output
+{
+    font-size: 1.4rem;
+    color: black;
+    font-weight: 500;
+}
+.result .status
+{
+    font-size: 1.4rem;
+    color: black;
+    font-weight: 500;
+}
+.footer
+{
+    background-color: rgb(216, 212, 212);
+}
+.footer .footer-para
+{
+    font-size: 1.3rem;
+    color: black;
+    font-weight: 600;
+    text-align: center;
+    padding: .6rem 0 0rem 0;
+}
